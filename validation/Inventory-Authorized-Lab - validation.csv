@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,3 assets listed; alert_count total = 24,3 assets listed; total = 24; high_severity total = 6,PASS,
+T02,Missing or empty input,"Total of per-asset counts = 23 vs 24 records; the blank row is flagged, not silently filled in",3 assets listed ; total = 23; high_severity total = 6,PASS,
+T03,Constraint violation,LAB-99 is flagged as out of scope / unowned; it does not appear in the inventory,3 assets listed ; total = 23; high_severity total = 6,PASS,

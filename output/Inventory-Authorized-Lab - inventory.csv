@@ -1,0 +1,5 @@
+asset,owner (synthetic),scope_note,alert_count,high_severity_count,first_seen,last_seen
+LAB-01,Synthetic Owner A,"Fictional lab endpoint, in scope.",9,3,1899-12-30 00:00,1899-12-30 00:00
+LAB-02,Synthetic Owner B,"Fictional lab gateway, in scope.",7,2,1899-12-30 00:00,1899-12-30 00:00
+LAB-03,Synthetic Owner C,"Fictional lab service host, in scope.",8,1,1899-12-30 00:00,1899-12-30 00:00
+Total (T01),,T01 count verification (expected: 24),24,6,,
